@@ -1,0 +1,200 @@
+[
+    {
+        "station": "Knowledge Park III",
+        "pollutant": "co",
+        "unit": "ppb",
+        "usable_samples": 578,
+        "training_samples": 404,
+        "validation_samples": 87,
+        "test_samples": 87,
+        "validation_MAE": 0.1949,
+        "random_forest": {
+            "MAE": 0.2649,
+            "RMSE": 0.3374,
+            "R2": 0.7702
+        },
+        "persistence_baseline": {
+            "MAE": 0.2521,
+            "RMSE": 0.3294,
+            "R2": 0.781
+        },
+        "MAE_improvement_percentage": -5.08,
+        "model_file": "knowledge_park_iii_co_1h.joblib"
+    },
+    {
+        "station": "Knowledge Park III",
+        "pollutant": "no2",
+        "unit": "ppb",
+        "usable_samples": 709,
+        "training_samples": 496,
+        "validation_samples": 106,
+        "test_samples": 107,
+        "validation_MAE": 6.797,
+        "random_forest": {
+            "MAE": 11.2313,
+            "RMSE": 16.5695,
+            "R2": 0.4883
+        },
+        "persistence_baseline": {
+            "MAE": 13.5623,
+            "RMSE": 24.152,
+            "R2": -0.0872
+        },
+        "MAE_improvement_percentage": 17.19,
+        "model_file": "knowledge_park_iii_no2_1h.joblib"
+    },
+    {
+        "station": "Knowledge Park III",
+        "pollutant": "pm10",
+        "unit": "\u00b5g/m\u00b3",
+        "usable_samples": 503,
+        "training_samples": 352,
+        "validation_samples": 75,
+        "test_samples": 76,
+        "validation_MAE": 34.6177,
+        "random_forest": {
+            "MAE": 43.81,
+            "RMSE": 64.1572,
+            "R2": 0.6325
+        },
+        "persistence_baseline": {
+            "MAE": 50.2895,
+            "RMSE": 71.4741,
+            "R2": 0.5439
+        },
+        "MAE_improvement_percentage": 12.88,
+        "model_file": "knowledge_park_iii_pm10_1h.joblib"
+    },
+    {
+        "station": "Knowledge Park III",
+        "pollutant": "so2",
+        "unit": "ppb",
+        "usable_samples": 551,
+        "training_samples": 385,
+        "validation_samples": 83,
+        "test_samples": 83,
+        "validation_MAE": 0.9833,
+        "random_forest": {
+            "MAE": 0.6526,
+            "RMSE": 0.7809,
+            "R2": 0.8351
+        },
+        "persistence_baseline": {
+            "MAE": 0.5708,
+            "RMSE": 0.6883,
+            "R2": 0.8719
+        },
+        "MAE_improvement_percentage": -14.33,
+        "model_file": "knowledge_park_iii_so2_1h.joblib"
+    },
+    {
+        "station": "Knowledge Park V",
+        "pollutant": "co",
+        "unit": "ppb",
+        "usable_samples": 517,
+        "training_samples": 361,
+        "validation_samples": 78,
+        "test_samples": 78,
+        "validation_MAE": 0.3606,
+        "random_forest": {
+            "MAE": 0.2276,
+            "RMSE": 0.2819,
+            "R2": 0.4028
+        },
+        "persistence_baseline": {
+            "MAE": 0.1243,
+            "RMSE": 0.1684,
+            "R2": 0.7868
+        },
+        "MAE_improvement_percentage": -83.11,
+        "model_file": "knowledge_park_v_co_1h.joblib"
+    },
+    {
+        "station": "Knowledge Park V",
+        "pollutant": "no2",
+        "unit": "ppb",
+        "usable_samples": 701,
+        "training_samples": 490,
+        "validation_samples": 105,
+        "test_samples": 106,
+        "validation_MAE": 6.9911,
+        "random_forest": {
+            "MAE": 14.7352,
+            "RMSE": 21.5631,
+            "R2": 0.4774
+        },
+        "persistence_baseline": {
+            "MAE": 13.0349,
+            "RMSE": 20.2243,
+            "R2": 0.5403
+        },
+        "MAE_improvement_percentage": -13.04,
+        "model_file": "knowledge_park_v_no2_1h.joblib"
+    },
+    {
+        "station": "Knowledge Park V",
+        "pollutant": "pm10",
+        "unit": "\u00b5g/m\u00b3",
+        "usable_samples": 644,
+        "training_samples": 450,
+        "validation_samples": 97,
+        "test_samples": 97,
+        "validation_MAE": 43.5635,
+        "random_forest": {
+            "MAE": 21.4697,
+            "RMSE": 33.8687,
+            "R2": 0.7786
+        },
+        "persistence_baseline": {
+            "MAE": 20.1639,
+            "RMSE": 32.1054,
+            "R2": 0.8011
+        },
+        "MAE_improvement_percentage": -6.48,
+        "model_file": "knowledge_park_v_pm10_1h.joblib"
+    },
+    {
+        "station": "Knowledge Park V",
+        "pollutant": "pm25",
+        "unit": "\u00b5g/m\u00b3",
+        "usable_samples": 636,
+        "training_samples": 445,
+        "validation_samples": 95,
+        "test_samples": 96,
+        "validation_MAE": 8.9922,
+        "random_forest": {
+            "MAE": 15.1286,
+            "RMSE": 34.7351,
+            "R2": 0.5272
+        },
+        "persistence_baseline": {
+            "MAE": 12.401,
+            "RMSE": 23.5027,
+            "R2": 0.7835
+        },
+        "MAE_improvement_percentage": -22.0,
+        "model_file": "knowledge_park_v_pm25_1h.joblib"
+    },
+    {
+        "station": "Knowledge Park V",
+        "pollutant": "so2",
+        "unit": "ppb",
+        "usable_samples": 642,
+        "training_samples": 449,
+        "validation_samples": 96,
+        "test_samples": 97,
+        "validation_MAE": 1.0562,
+        "random_forest": {
+            "MAE": 2.2993,
+            "RMSE": 2.7627,
+            "R2": -0.3368
+        },
+        "persistence_baseline": {
+            "MAE": 0.9071,
+            "RMSE": 1.3231,
+            "R2": 0.6934
+        },
+        "MAE_improvement_percentage": -153.48,
+        "model_file": "knowledge_park_v_so2_1h.joblib"
+    }
+]

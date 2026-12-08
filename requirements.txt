@@ -1,0 +1,15 @@
+
+fastapi
+uvicorn
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn
+joblib
+matplotlib
+seaborn
+plotly
+streamlit
+requests
+python-dotenv
+pydantic
+python 

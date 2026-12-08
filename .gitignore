@@ -1,0 +1,30 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env*
+!.env.example
+
+# Large datasets and simulation outputs
+backend/data/
+data/
+logs/
+
+# Frontend dependencies and builds
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+
+# Temporary files
+*.log
+project_inventory.csv
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+*.tmp

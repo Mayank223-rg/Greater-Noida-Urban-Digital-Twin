@@ -1,0 +1,41 @@
+{
+    "project": "Greater Noida Urban Digital Twin",
+    "target": "Next five-minute traffic speed (km/h)",
+    "model": "Random Forest Regressor",
+    "prediction_horizon_seconds": 300,
+    "dataset": "greater_noida_traffic_ml.csv",
+    "random_state": 42,
+    "valid_prediction_pairs": 6889,
+    "road_wise_evaluation": {
+        "split": "road_wise",
+        "training_records": 5474,
+        "testing_records": 1415,
+        "random_forest": {
+            "MAE": 8.6105,
+            "RMSE": 11.8363,
+            "R2": 0.5738
+        },
+        "persistence_baseline": {
+            "MAE": 9.2531,
+            "RMSE": 13.7741,
+            "R2": 0.4228
+        }
+    },
+    "chronological_evaluation": {
+        "split": "chronological",
+        "training_records": 5511,
+        "testing_records": 1378,
+        "random_forest": {
+            "MAE": 8.4947,
+            "RMSE": 11.809,
+            "R2": 0.6796
+        },
+        "persistence_baseline": {
+            "MAE": 9.7198,
+            "RMSE": 14.7157,
+            "R2": 0.5024
+        }
+    },
+    "road_overlap": 0,
+    "feature_importance_file": "traffic_feature_importance.csv"
+}

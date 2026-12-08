@@ -1,0 +1,47 @@
+{
+    "overall_random_forest": {
+        "MAE": 8.58,
+        "RMSE": 11.7881,
+        "R2": 0.5772
+    },
+    "overall_persistence_baseline": {
+        "MAE": 9.2531,
+        "RMSE": 13.7741,
+        "R2": 0.4228
+    },
+    "area_wise_metrics": [
+        {
+            "area_name": "Knowledge Park III",
+            "records": 375.0,
+            "MAE": 8.8588,
+            "RMSE": 11.8615,
+            "R2": 0.5739
+        },
+        {
+            "area_name": "Knowledge Park V",
+            "records": 280.0,
+            "MAE": 9.3728,
+            "RMSE": 13.2186,
+            "R2": 0.4415
+        },
+        {
+            "area_name": "Pari Chowk",
+            "records": 352.0,
+            "MAE": 7.4314,
+            "RMSE": 10.1095,
+            "R2": 0.6345
+        },
+        {
+            "area_name": "Surajpur",
+            "records": 408.0,
+            "MAE": 8.7707,
+            "RMSE": 12.0221,
+            "R2": 0.5403
+        }
+    ],
+    "mean_absolute_error": 8.58,
+    "median_absolute_error": 6.0998,
+    "within_5_kmh_percentage": 41.98,
+    "within_10_kmh_percentage": 70.11,
+    "baseline_mae_improvement_percentage": 7.27
+}

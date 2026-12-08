@@ -1,0 +1,26 @@
+{
+    "project": "Greater Noida Urban Digital Twin",
+    "target": "Next-hour PM2.5 concentration",
+    "unit": "ug/m3",
+    "model": "Random Forest Regressor",
+    "prediction_horizon_hours": 1,
+    "split_strategy": "Chronological station-wise 80/20",
+    "training_records": 1174,
+    "testing_records": 294,
+    "training_stations": [
+        "site_1541",
+        "site_5121",
+        "site_100429"
+    ],
+    "random_forest": {
+        "MAE": 23.0456,
+        "RMSE": 43.9169,
+        "R2": 0.7526
+    },
+    "persistence_baseline": {
+        "MAE": 20.4207,
+        "RMSE": 36.7351,
+        "R2": 0.8269
+    },
+    "feature_importance_file": "pollution_feature_importance.csv"
+}

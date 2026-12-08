@@ -1,0 +1,10 @@
+station,pollutant,samples,test_samples,RF_MAE,RF_RMSE,RF_R2,Baseline_MAE,MAE_improvement_percent
+Knowledge Park III,co,578,87,0.2649,0.3374,0.7702,0.2521,-5.08
+Knowledge Park III,no2,709,107,11.2313,16.5695,0.4883,13.5623,17.19
+Knowledge Park III,pm10,503,76,43.81,64.1572,0.6325,50.2895,12.88
+Knowledge Park III,so2,551,83,0.6526,0.7809,0.8351,0.5708,-14.33
+Knowledge Park V,co,517,78,0.2276,0.2819,0.4028,0.1243,-83.11
+Knowledge Park V,no2,701,106,14.7352,21.5631,0.4774,13.0349,-13.04
+Knowledge Park V,pm10,644,97,21.4697,33.8687,0.7786,20.1639,-6.48
+Knowledge Park V,pm25,636,96,15.1286,34.7351,0.5272,12.401,-22.0
+Knowledge Park V,so2,642,97,2.2993,2.7627,-0.3368,0.9071,-153.48

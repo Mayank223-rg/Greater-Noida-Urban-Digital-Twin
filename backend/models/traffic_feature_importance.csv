@@ -1,0 +1,17 @@
+feature,importance
+numeric__speed_kmh,0.5758465260280184
+numeric__road_length_m,0.07894193922082092
+numeric__density,0.0748585858328999
+numeric__speed_limit_mps,0.05579648283649342
+numeric__timeLoss,0.04592933025343651
+numeric__occupancy,0.04411533737827736
+numeric__distance_from_area_m,0.04179513850969667
+numeric__hour,0.02823234973340013
+numeric__minute,0.02332664296772172
+numeric__flow,0.012338218094748395
+categorical__area_name_Surajpur,0.006633905348162339
+categorical__area_name_Knowledge Park V,0.00514443565627712
+categorical__area_name_Pari Chowk,0.0038968227341719115
+categorical__area_name_Knowledge Park III,0.0025545264806225406
+numeric__lane_count,0.0005620746866516357
+numeric__waitingTime,2.7684238601067504e-05
